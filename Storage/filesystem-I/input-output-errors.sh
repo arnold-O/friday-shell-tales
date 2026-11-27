@@ -110,7 +110,7 @@ showed the expected:
 /dev/mapper/rhel-var_log -> ../dm-9
 ```
 
-I could then mount the filesystem using its normal configured path:
+I could then mount the filesystem using its normal configured path seen below:
 
 ```bash
 mount /dev/mapper/rhel-var_log /var/log
